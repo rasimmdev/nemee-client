@@ -1,0 +1,60 @@
+{
+  "home": {
+    "eyebrow": "Discover what's next",
+    "headlinePrefix": "A better way to ",
+    "headlineAccent": "shopping",
+    "description": "Explore products like a feed. Fast. Simple. Addictive.",
+    "logIn": "Log In",
+    "signUp": "Sign up"
+  },
+  "login": {
+    "eyebrow": "Melde dich an, um fortzufahren",
+    "title": "Willkommen",
+    "titleAccent": "bei nemee",
+    "subtitle": "Enter your details to continue.",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Passwort",
+    "passwordPlaceholder": "••••••••",
+    "submit": "Weiter",
+    "back": "Zurück",
+    "forgotPassword": "Passwort vergessen?",
+    "or": "Oder weiter mit",
+    "continueWithGoogle": "Weiter mit Google",
+    "continueWithApple": "Weiter mit Apple"
+  },
+  "register": {
+    "eyebrow": "Konto erstellen",
+    "title": "Werde Teil",
+    "titleAccent": "von nemee",
+    "back": "Zurück",
+    "name": "Name",
+    "namePlaceholder": "Alex",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Passwort",
+    "passwordPlaceholder": "••••••••",
+    "confirmPassword": "Passwort bestätigen",
+    "confirmPasswordPlaceholder": "••••••••",
+    "submit": "Konto erstellen",
+    "or": "Oder weiter mit",
+    "continueWithGoogle": "Weiter mit Google",
+    "continueWithApple": "Weiter mit Apple",
+    "hasAccount": "Schon ein Konto? Anmelden"
+  },
+  "passwordReset": {
+    "eyebrow": "Konto wiederherstellen",
+    "title": "Passwort",
+    "titleAccent": "zurücksetzen",
+    "back": "Zurück",
+    "subtitle": "Wir senden dir einen Link, wenn diese E-Mail registriert ist.",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "submit": "Link senden",
+    "backToSignIn": "Zurück zur Anmeldung"
+  },
+  "languagePicker": {
+    "title": "Sprache",
+    "subtitle": "Wählen Sie Ihre bevorzugte Sprache"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "home": {
+    "eyebrow": "Discover what's next",
+    "headlinePrefix": "A better way to ",
+    "headlineAccent": "shopping",
+    "description": "Explore products like a feed. Fast. Simple. Addictive.",
+    "logIn": "Start shopping",
+    "signUp": "I'm new ",
+    "poweredBy": "Powered by Nemee"
+  },
+  "login": {
+    "eyebrow": "Sign in to continue",
+    "title": "Welcome",
+    "titleAccent": "to nemee",
+    "back": "Back",
+    "enterDetails": "Enter your details to continue",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "••••••••",
+    "submit": "Continue",
+    "signUp": "I'm new here",
+    "forgotPassword": "Forgot password?",
+    "or": "Or continue with",
+    "continueWithGoogle": "Continue with Google",
+    "continueWithApple": "Continue with Apple"
+  },
+  "register": {
+    "eyebrow": "Create your account",
+    "title": "Join",
+    "titleAccent": "nemee",
+    "back": "Back",
+    "name": "Name",
+    "namePlaceholder": "Alex",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "••••••••",
+    "confirmPassword": "Confirm password",
+    "confirmPasswordPlaceholder": "••••••••",
+    "submit": "Create account",
+    "or": "Or continue with",
+    "continueWithGoogle": "Continue with Google",
+    "continueWithApple": "Continue with Apple",
+    "hasAccount": "Already have an account? Sign in"
+  },
+  "registerWizard": {
+    "continue": "Continue",
+    "finish": "Create account",
+    "meta": {
+      "0": {
+        "eyebrow": "Step 1 of 6",
+        "title": "Your",
+        "titleAccent": "name"
+      },
+      "1": {
+        "eyebrow": "Step 2 of 6",
+        "title": "Contact",
+        "titleAccent": "details"
+      },
+      "2": {
+        "eyebrow": "Step 3 of 6",
+        "title": "Verify",
+        "titleAccent": "email"
+      },
+      "3": {
+        "eyebrow": "Step 4 of 6",
+        "title": "Date of",
+        "titleAccent": "birth"
+      },
+      "4": {
+        "eyebrow": "Step 5 of 6",
+        "title": "Where you",
+        "titleAccent": "live"
+      },
+      "5": {
+        "eyebrow": "Step 6 of 6",
+        "title": "Almost",
+        "titleAccent": "there"
+      }
+    },
+    "step1": {
+      "firstName": "First name",
+      "firstNamePh": "Alex",
+      "lastName": "Last name",
+      "lastNamePh": "Morgan"
+    },
+    "step2": {
+      "email": "Email",
+      "emailPh": "you@example.com",
+      "phone": "Phone",
+      "phonePh": "+14155552671",
+      "phoneHint": "Use international format with + and country code (8–15 digits)."
+    },
+    "step3": {
+      "subtitle": "Enter the 6-digit code we sent to your email.",
+      "code": "Verification code",
+      "devCode": "Demo code: {{code}}",
+      "resend": "Resend code"
+    },
+    "step4": {
+      "subtitle": "You must be at least 18 years old."
+    },
+    "step5": {
+      "country": "Country",
+      "countryPh": "Search country",
+      "city": "City",
+      "cityPh": "Search city"
+    },
+    "step6": {
+      "photo": "Profile photo",
+      "photoTap": "Tap to choose a photo",
+      "interests": "Interests (pick at least one)"
+    },
+    "interests": {
+      "fashion": "Fashion",
+      "beauty": "Beauty",
+      "electronics": "Electronics",
+      "home": "Home",
+      "sports": "Sports",
+      "fitness": "Fitness",
+      "food": "Food",
+      "travel": "Travel",
+      "music": "Music",
+      "art": "Art",
+      "books": "Books",
+      "gaming": "Gaming",
+      "pets": "Pets",
+      "outdoors": "Outdoors",
+      "wellness": "Wellness"
+    },
+    "errors": {
+      "required": "This field is required.",
+      "tooLong": "Too long.",
+      "invalidName": "Use letters, spaces, hyphens, or apostrophes only.",
+      "emailInvalid": "Enter a valid email address.",
+      "phoneInvalid": "Use international format: + and digits only (8–15 digits after +).",
+      "otpFormat": "Enter the 6-digit code.",
+      "otpMismatch": "Code doesn’t match. Try again.",
+      "otpNotSent": "Request a new code first.",
+      "futureDate": "Date can’t be in the future.",
+      "under18": "You must be 18 or older.",
+      "countryRequired": "Choose a country.",
+      "cityTooShort": "City is too short.",
+      "cityTooLong": "City name is too long.",
+      "cityInvalid": "Pick a city from the list for this country.",
+      "photoRequired": "Add a profile photo.",
+      "interestsMin": "Choose at least one interest.",
+      "interestsMax": "Too many interests selected."
+    }
+  },
+  "passwordReset": {
+    "eyebrow": "Account recovery",
+    "title": "Reset",
+    "titleAccent": "password",
+    "back": "Back",
+    "subtitle": "We'll email you a link to reset your password if this address is registered.",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "submit": "Send reset link",
+    "backToSignIn": "Back to sign in"
+  },
+  "languagePicker": {
+    "title": "Language",
+    "subtitle": "Choose your preferred language"
+  }
+}

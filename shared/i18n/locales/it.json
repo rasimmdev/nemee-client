@@ -1,0 +1,60 @@
+{
+  "home": {
+    "eyebrow": "Scopri cosa c'è di nuovo",
+    "headlinePrefix": "A better way to ",
+    "headlineAccent": "shopping",
+    "description": "Explore products like a feed. Fast. Simple. Addictive.",
+    "logIn": "Log In",
+    "signUp": "Sign up"
+  },
+  "login": {
+    "eyebrow": "Accedi per continuare",
+    "title": "Benvenuto",
+    "titleAccent": "su nemee",
+    "subtitle": "Enter your details to continue.",
+    "email": "Email",
+    "emailPlaceholder": "tu@esempio.com",
+    "password": "Password",
+    "passwordPlaceholder": "••••••••",
+    "submit": "Continua",
+    "back": "Indietro",
+    "forgotPassword": "Password dimenticata?",
+    "or": "Oppure continua con",
+    "continueWithGoogle": "Continua con Google",
+    "continueWithApple": "Continua con Apple"
+  },
+  "register": {
+    "eyebrow": "Crea il tuo account",
+    "title": "Unisciti",
+    "titleAccent": "a nemee",
+    "back": "Indietro",
+    "name": "Nome",
+    "namePlaceholder": "Alex",
+    "email": "Email",
+    "emailPlaceholder": "tu@esempio.com",
+    "password": "Password",
+    "passwordPlaceholder": "••••••••",
+    "confirmPassword": "Conferma password",
+    "confirmPasswordPlaceholder": "••••••••",
+    "submit": "Crea account",
+    "or": "Oppure continua con",
+    "continueWithGoogle": "Continua con Google",
+    "continueWithApple": "Continua con Apple",
+    "hasAccount": "Hai già un account? Accedi"
+  },
+  "passwordReset": {
+    "eyebrow": "Recupero account",
+    "title": "Reimposta",
+    "titleAccent": "la password",
+    "back": "Indietro",
+    "subtitle": "Ti invieremo un link se questa email è registrata.",
+    "email": "Email",
+    "emailPlaceholder": "tu@esempio.com",
+    "submit": "Invia link",
+    "backToSignIn": "Torna al login"
+  },
+  "languagePicker": {
+    "title": "Lingua",
+    "subtitle": "Scegli la lingua preferita"
+  }
+}

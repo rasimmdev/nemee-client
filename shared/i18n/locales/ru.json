@@ -1,0 +1,60 @@
+{
+  "home": {
+    "eyebrow": "Discover what's next",
+    "headlinePrefix": "A better way to ",
+    "headlineAccent": "shopping",
+    "description": "Explore products like a feed. Fast. Simple. Addictive.",
+    "logIn": "Войти",
+    "signUp": "Регистрация"
+  },
+  "login": {
+    "eyebrow": "Войдите, чтобы продолжить",
+    "title": "С возвращением",
+    "titleAccent": "в nemee",
+    "subtitle": "Введите данные, чтобы продолжить.",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Пароль",
+    "passwordPlaceholder": "••••••••",
+    "submit": "Продолжить",
+    "back": "Назад",
+    "forgotPassword": "Забыли пароль?",
+    "or": "Или продолжить с",
+    "continueWithGoogle": "Войти через Google",
+    "continueWithApple": "Войти через Apple"
+  },
+  "register": {
+    "eyebrow": "Создайте аккаунт",
+    "title": "Присоединяйтесь",
+    "titleAccent": "к nemee",
+    "back": "Назад",
+    "name": "Имя",
+    "namePlaceholder": "Алекс",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Пароль",
+    "passwordPlaceholder": "••••••••",
+    "confirmPassword": "Пароль ещё раз",
+    "confirmPasswordPlaceholder": "••••••••",
+    "submit": "Создать аккаунт",
+    "or": "Или продолжить с",
+    "continueWithGoogle": "Войти через Google",
+    "continueWithApple": "Войти через Apple",
+    "hasAccount": "Уже есть аккаунт? Войти"
+  },
+  "passwordReset": {
+    "eyebrow": "Восстановление",
+    "title": "Сброс",
+    "titleAccent": "пароля",
+    "back": "Назад",
+    "subtitle": "Мы отправим ссылку на email, если такой аккаунт есть.",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "submit": "Отправить ссылку",
+    "backToSignIn": "Назад ко входу"
+  },
+  "languagePicker": {
+    "title": "Язык",
+    "subtitle": "Выберите предпочитаемый язык"
+  }
+}
